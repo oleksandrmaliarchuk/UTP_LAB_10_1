@@ -60,7 +60,7 @@ public
 
     @Override
     public void accept(int value) {
-        circles[++circlesCount] = value;
+        circles[circlesCount++] = value;
         drawPanel.repaint();
     }
 }

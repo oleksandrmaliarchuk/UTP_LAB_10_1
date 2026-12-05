@@ -30,7 +30,7 @@ class MyFrame
 
         Panel drawPanel = new Panel(){
             public void paint(Graphics g){
-                for(int i = 0; i < circles.length; i++){
+                for(int i = 0; i < circlesCount; i++){
                     int[] decoded = PositionAndColor.decode(
                             MyFrame.this.circles[i]
                     );
